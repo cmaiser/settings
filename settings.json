@@ -1,0 +1,82 @@
+{
+  // Files
+  "files.watcherExclude": {
+    "**/target": true
+  },
+
+  // Search / Explorer
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/dist": true
+  },
+
+  // Editor
+  "editor.fontFamily": "JetBrains Mono, Fira Code, monospace",
+  "editor.fontSize": 14,
+  "editor.fontLigatures": true,
+  "editor.cursorBlinking": "phase",
+  "editor.autoClosingBrackets": "never",
+  "editor.autoClosingQuotes": "never",
+  "editor.renderLineHighlight": "none",
+  "editor.scrollbar.vertical": "visible",
+  "editor.scrollbar.horizontal": "visible",
+  "editor.scrollbar.verticalScrollbarSize": 8, 
+  "editor.scrollbar.horizontalScrollbarSize": 8,
+
+  // Minimap
+  "editor.minimap.enabled": true,
+  "editor.minimap.showSlider": "mouseover",
+  "editor.minimap.renderCharacters": false, // blocks instead of tiny letters
+  "editor.minimap.maxColumn": 60,            // width before it cuts off
+  "editor.minimap.scale": 1,                 // 1 = normal, 2 = bigger
+
+  // Token colors
+  "editor.tokenColorCustomizations": {
+    "textMateRules": [
+      {
+        "scope": "invalid",
+        "settings": {
+          "foreground": "#ff0000"
+        }
+      },
+      {
+        "scope": "copilot",
+        "settings": {
+          "foreground": "#00ffaa"
+        }
+      }
+    ]
+  },
+
+  // Workbench
+  "workbench.iconTheme": "material-icon-theme", // requires extension
+  "workbench.colorCustomizations": {
+    "editorError.foreground": "#ff0000",
+    "tab.activeBorderTop": "#8BE9FD",
+    "tab.activeForeground": "#8BE9FD",
+    "tab.inactiveForeground": "#A6B0E0"
+  },
+  "workbench.editor.tabSizing": "fit",
+  "workbench.editor.decorations.colors": false,
+  "workbench.editor.decorations.badges": false,
+
+  // Window / Terminal
+  "window.title": "${dirty}${activeEditorMedium}${separator}${rootName}",
+  "window.zoomLevel": 0,
+  "terminal.integrated.fontSize": 14,
+  "terminal.integrated.cursorStyle": "underline",
+  "terminal.integrated.scrollback": 10000,
+
+  // Git / Extensions
+  "git.decorations.enabled": false,
+  "gitlens.currentLine.enabled": false,
+  "git.enabled": false,
+
+  // Language-specific
+  "javascript.suggest.autoImports": true,
+
+  // Breadcrumbs
+  "breadcrumbs.enabled": true,
+  "breadcrumbs.filePath": "on",    // "on" | "last" | "off"
+  "breadcrumbs.symbolPath": "off" // hide the symbol (function/class) chain
+}
